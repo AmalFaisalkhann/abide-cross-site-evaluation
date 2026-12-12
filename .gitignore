@@ -1,0 +1,6 @@
+# data and large files are not stored in this repository
+abide_data/
+*.npz
+QUICK_*
+.ipynb_checkpoints/
+__pycache__/
