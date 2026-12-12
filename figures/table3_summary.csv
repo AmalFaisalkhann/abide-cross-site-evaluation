@@ -1,0 +1,12 @@
+analysis,accuracy,note,balanced_accuracy,sensitivity,specificity,auc
+Always predict control,53.5,majority-class baseline,,,,
+Random 80/20 splits (50 repeats),67.2,mean over repeats,67.1,65.9,68.3,0.733
+Random 80/20 splits + ComBat (50 repeats),66.1,mean over repeats,66.1,66.6,65.7,0.721
+Size-matched random holdout (20 repeats per institution),66.9,weighted mean over institutions; only accuracy was saved,,,,
+Size-matched random holdout + ComBat,66.4,weighted mean over institutions; only accuracy was saved,,,,
+Unseen institution (primary),66.2,95% CI (institutions) 62.1-69.6,66.3,66.8,65.7,0.718
+Unseen institution + ComBat,65.8,95% CI (institutions) 61.0-69.2,65.8,66.1,65.5,0.723
+"Motion only (mean FD), unseen institution",56.8,diagnostic,54.5,21.9,87.1,0.58
+Sensitivity: 20 site datasets separate,67.8,,67.7,66.3,69.0,0.73
+Sensitivity: exclude mean FD > 0.5 mm (n removed = 10),66.9,,67.0,68.0,65.9,0.718
+"Sensitivity: logistic regression (L2, C=1)",67.9,,67.9,67.6,68.1,0.725

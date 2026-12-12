@@ -1,0 +1,88 @@
+{
+  "quick_test": false,
+  "seed": 20261208,
+  "C": 1.0,
+  "n_people": 856,
+  "n_institutions": 17,
+  "random_split": {
+    "accuracy": 0.6719,
+    "balanced_acc": 0.6709,
+    "sensitivity": 0.659,
+    "specificity": 0.6828,
+    "auc": 0.733
+  },
+  "loio_pooled": {
+    "accuracy": 0.6624,
+    "balanced_acc": 0.6628,
+    "sensitivity": 0.6683,
+    "specificity": 0.6572,
+    "auc": 0.7181,
+    "mean_site_auc": 0.7146,
+    "always_control_acc": 0.535
+  },
+  "loio_pooled_acc_ci_institutions": [
+    0.6210600185985029,
+    0.6957687432382245
+  ],
+  "loio_pooled_acc_ci_people": [
+    0.629643691588785,
+    0.6939252336448598
+  ],
+  "matched_weighted_acc_diff": -0.006775700934579441,
+  "matched_weighted_acc_diff_ci": [
+    -0.04801460033517927,
+    0.026459769752685356
+  ],
+  "matched_weighted_balacc_diff": -0.007032787444316404,
+  "site_prediction_accuracy": 0.8726635514018691,
+  "site_chance": 0.1985981308411215,
+  "motion_only_pooled": {
+    "accuracy": 0.5678,
+    "balanced_acc": 0.5449,
+    "sensitivity": 0.2186,
+    "specificity": 0.8712,
+    "auc": 0.5802,
+    "mean_site_auc": 0.5316,
+    "always_control_acc": 0.535
+  },
+  "sensitivity": [
+    {
+      "analysis": "20 site datasets separate",
+      "accuracy": 0.6776,
+      "balanced_acc": 0.6766,
+      "sensitivity": 0.6633,
+      "specificity": 0.69,
+      "auc": 0.7296,
+      "mean_site_auc": 0.7233,
+      "always_control_acc": 0.535
+    },
+    {
+      "analysis": "exclude mean FD > 0.5 mm (n removed = 10)",
+      "accuracy": 0.669,
+      "balanced_acc": 0.6698,
+      "sensitivity": 0.6803,
+      "specificity": 0.6593,
+      "auc": 0.7175,
+      "mean_site_auc": 0.7156,
+      "always_control_acc": 0.5378
+    },
+    {
+      "analysis": "logistic regression (L2, C=1)",
+      "accuracy": 0.6787,
+      "balanced_acc": 0.6786,
+      "sensitivity": 0.6759,
+      "specificity": 0.6812,
+      "auc": 0.7253,
+      "mean_site_auc": 0.7193,
+      "always_control_acc": 0.535
+    }
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3"
+  },
+  "timestamp": "2026-12-08 10:02:48"
+}

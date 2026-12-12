@@ -1,0 +1,6 @@
+characteristic,autism,control,p_value
+n,398,458,
+male (%),86.9,80.8,0.0196 (chi-square)
+"age, mean (SD)",17.0 (8.0),16.7 (7.2),0.96 (Mann-Whitney)
+"full-scale IQ, mean (SD)",105.7 (17.0),111.0 (12.1),1.52e-06 (Mann-Whitney; IQ missing for 58)
+"mean framewise displacement, median [IQR] (mm)",0.089 [0.057-0.144],0.068 [0.045-0.109],8.63e-07 (Mann-Whitney)

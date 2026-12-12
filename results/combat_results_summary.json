@@ -1,0 +1,81 @@
+{
+  "quick_test": false,
+  "seed": 20261208,
+  "n_people": 856,
+  "covariates_kept": [
+    "age",
+    "female"
+  ],
+  "diagnosis_used_by_combat": false,
+  "random_split_combat": {
+    "accuracy": 0.6609,
+    "balanced_acc": 0.6613,
+    "sensitivity": 0.6661,
+    "specificity": 0.6566,
+    "auc": 0.721
+  },
+  "loio_pooled_combat": {
+    "accuracy": 0.6577,
+    "balanced_acc": 0.6579,
+    "sensitivity": 0.6608,
+    "specificity": 0.655,
+    "auc": 0.7233,
+    "mean_site_auc": 0.7074
+  },
+  "loio_pooled_plain": {
+    "accuracy": 0.6624,
+    "balanced_acc": 0.6628,
+    "sensitivity": 0.6683,
+    "specificity": 0.6572,
+    "auc": 0.7181,
+    "mean_site_auc": 0.7146,
+    "always_control_acc": 0.535
+  },
+  "h2_acc_change": -0.004672897196261682,
+  "h2_acc_change_ci_institutions": [
+    -0.023653795286639162,
+    0.014071002904550453
+  ],
+  "h2_balacc_change": -0.0048605472778741055,
+  "h2_balacc_change_ci_institutions": [
+    -0.023475116228761608,
+    0.015261712321602427
+  ],
+  "unseen_minus_matched_combat": -0.006775700934579451,
+  "unseen_minus_matched_combat_ci": [
+    -0.05628703874331698,
+    0.028188239835306203
+  ],
+  "unseen_minus_matched_plain": -0.00677570093457946,
+  "matched_acc_combat": 0.6644859813084113,
+  "matched_acc_plain": 0.6691588785046728,
+  "exploratory_spread": {
+    "no harmonization": {
+      "sd_sensitivity_all17": 0.195,
+      "sd_specificity_all17": 0.159,
+      "sd_sensitivity_large": 0.15,
+      "sd_specificity_large": 0.144,
+      "sd_accuracy_large": 0.074
+    },
+    "ComBat": {
+      "sd_sensitivity_all17": 0.099,
+      "sd_specificity_all17": 0.139,
+      "sd_sensitivity_large": 0.085,
+      "sd_specificity_large": 0.104,
+      "sd_accuracy_large": 0.072
+    }
+  },
+  "site_identification_after_combat": {
+    "accuracy": 0.07476635514018691,
+    "balanced_accuracy": 0.03655072508885351,
+    "chance": 0.1985981308411215,
+    "before_combat_accuracy": 0.8726635514018691
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1"
+  },
+  "timestamp": "2026-12-08 21:34:54"
+}
