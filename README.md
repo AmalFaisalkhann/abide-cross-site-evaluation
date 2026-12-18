@@ -27,6 +27,7 @@ Per-institution accuracy varied widely (52% to 78%), but most institutions are s
 | `notebooks/01_abide_data_setup.ipynb` | Downloads the preprocessed ABIDE I data and builds the 19,900 connectivity features per person |
 | `notebooks/02_evaluation.ipynb` | Random split, leave-one-institution-out, size-matched holdout, and diagnostics |
 | `notebooks/03_combat_harmonization.ipynb` | ComBat harmonization (own implementation, checked against `neuroCombat`) and its evaluation |
+| `scripts/confound_baseline.py` | Exploratory baseline that predicts diagnosis from age, sex and head motion only |
 | `scripts/make_figures.py` | Rebuilds every figure and table from the files in `results/` (runs no models) |
 | `results/` | The saved outputs of the full runs, plus the subject table |
 | `figures/` | Figures (PDF and PNG) and tables (CSV) for the paper |
@@ -63,4 +64,4 @@ The study design, analysis code, figures and first drafts of the manuscript were
 
 Code is released under the MIT License (see `LICENSE`). Citation details will be added when the manuscript is available.
 
-Author: [AMAL FAISAL] (GitHub: AmalFaisalkhann)
+Author: [YOUR FULL NAME] (GitHub: AmalFaisalkhann)

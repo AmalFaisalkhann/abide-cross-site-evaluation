@@ -157,6 +157,11 @@ t3 = [dict(analysis="Always predict control", accuracy=round(baseline, 1), note=
       row("Unseen institution + ComBat", Sc["loio_pooled_combat"], f"95% CI (institutions) {ci_combat[0]:.1f}-{ci_combat[1]:.1f}"),
       row("Motion only (mean FD), unseen institution", Sp["motion_only_pooled"], "diagnostic"),
       *[row("Sensitivity: " + s["analysis"], s) for s in Sp["sensitivity"]]]
+cb_path = os.path.join(R, "confound_baseline.json")
+if os.path.exists(cb_path):
+    cb = json.load(open(cb_path)); u = cb["unseen_institution"]
+    t3.append(dict(analysis="Confound-only (age, sex, motion), unseen institution", accuracy=round(u["accuracy"] * 100, 1), balanced_accuracy=round(u["balanced_acc"] * 100, 1),
+                   auc=round(u["auc"], 3), note="exploratory; no brain features"))
 pd.DataFrame(t3).to_csv(os.path.join(O, "table3_summary.csv"), index=False)
 
 # Table 4: characteristics by diagnostic group (descriptive tests; not part of the pre-specified analyses)

@@ -71,3 +71,8 @@ The original plan above is unchanged. This note records everything that was adde
 - Descriptive analyses added in the figure script: a comparison of the autism and control groups on age, sex, IQ and head motion (Table 4), and the 95% interval for pooled accuracy with ComBat, computed by the same bootstrap over institutions from the per-institution counts.
 - ComBat implementation: our own implementation of parametric empirical-Bayes ComBat, checked against neuroCombat 0.2.12 (maximum difference 4e-14 on synthetic data). For a held-out unseen institution, its additive and multiplicative effects are estimated from its own unlabeled features, with covariate effects, grand mean and pooled variance from the training institutions and priors averaged over the training institutions.
 - Still pending from the original plan: the permutation test on the final model.
+
+## Addendum 2 (December 2026): confound-only baseline
+- Added after the Notebook 3 results were seen, prompted by a recent preprint in which a model using only age, sex, brain volume and site outperformed brain-based models (Akar et al., 2026). This is exploratory.
+- A logistic regression using only age, sex and mean framewise displacement (no brain connectivity) was evaluated under leave-one-institution-out, and under the same 50 random 80/20 splits with and without institution indicators. Script: scripts/confound_baseline.py; output: results/confound_baseline.json.
+- No pre-specified analysis was changed.

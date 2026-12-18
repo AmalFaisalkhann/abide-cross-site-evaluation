@@ -1,0 +1,24 @@
+{
+  "note": "exploratory; added after main results were seen",
+  "features": "age, female, mean framewise displacement",
+  "unseen_institution": {
+    "accuracy": 0.5549065420560748,
+    "balanced_acc": 0.5341938952403942,
+    "auc": 0.5676636457396151
+  },
+  "unseen_institution_acc_ci_institutions": [
+    0.5099685856360594,
+    0.5864352750411518
+  ],
+  "random_split_with_institution_indicators": {
+    "accuracy": 0.5722093023255814,
+    "balanced_acc": 0.5581230434190826,
+    "auc": 0.6060922825643119
+  },
+  "random_split_without_institution_indicators": {
+    "accuracy": 0.5668604651162792,
+    "balanced_acc": 0.544411324350075,
+    "auc": 0.5875622703144141
+  },
+  "majority_baseline": 0.5350467289719626
+}
