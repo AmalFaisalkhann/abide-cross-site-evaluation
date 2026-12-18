@@ -64,4 +64,4 @@ The study design, analysis code, figures and first drafts of the manuscript were
 
 Code is released under the MIT License (see `LICENSE`). Citation details will be added when the manuscript is available.
 
-Author: [YOUR FULL NAME] (GitHub: AmalFaisalkhann)
+Author: [AMAL FAISAL] (GitHub: AmalFaisalkhann)
